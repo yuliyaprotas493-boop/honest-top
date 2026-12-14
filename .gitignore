@@ -1,0 +1,11 @@
+.env
+__pycache__/
+*.pyc
+# 演示视频 54MB，提交时单独上传，不进仓库
+demo-video-v4.mp4
+demo-video-v4-blender.mp4
+demo-video-v4-old.mp4
+# Blender 渲染帧 318MB 与校验图、日志不进仓库（scene.py / render_all.py / edit.sh 进）
+blender/frames/
+blender/verify/
+*.log

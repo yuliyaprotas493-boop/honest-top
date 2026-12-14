@@ -1,0 +1,1026 @@
+{
+  "age_days": 1,
+  "enumeration": "GeckoTerminal pools 列表第 1-10 页（200 支，按热度排），按 pool_created_at 筛出 2026-12-06 上线的池子。new_pools 只放行最近几分钟的新池，11 月窗口靠翻页取不到；彻底归零的池子进不了前 200，死币占比是下限。",
+  "fetched_at": "2026-12-07T11:55:50.211848Z",
+  "pools": [
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T20:22:19Z",
+      "launchpad": "pumpswap",
+      "pool": "2JtLt8hxmMaDhqxnNjrT2YSynnYqW8jTwumApJTVAhZ5",
+      "price_launch_usd": 6.247187108886457e-05,
+      "snapshots": {},
+      "token": "LAURA"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T14:06:33Z",
+      "launchpad": "pumpswap",
+      "pool": "2KwxtmbA8brd3HKLWruXcJcBmcDGgmvPDGrLzPQ225qd",
+      "price_launch_usd": 2.8182392491939857e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.2281544674885363e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 6.707016829481785
+        }
+      },
+      "token": "P=NIS"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T12:40:54Z",
+      "launchpad": "pumpswap",
+      "pool": "2QeUGJBo2KmUQbcteEewMiFubnMvfRnrqZDtNDJxQtDm",
+      "price_launch_usd": 2.6438859348383438e-05,
+      "snapshots": {},
+      "token": "MRV"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T12:26:44Z",
+      "launchpad": "pumpswap",
+      "pool": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+      "price_launch_usd": 3.766406184005187e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 0.0006197870970573977,
+          "txns_24h": null,
+          "volume_24h_usd": 567261.736267674
+        }
+      },
+      "token": "Blip"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T19:27:12Z",
+      "launchpad": "pumpswap",
+      "pool": "2UCPWa1iZ17wPYkcLEARFwcpWKVDC4keacDXsE2zm3SD",
+      "price_launch_usd": 7.40782241231537e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 0.00020822684173024588,
+          "txns_24h": null,
+          "volume_24h_usd": 3698751.3920920277
+        }
+      },
+      "token": "MONA"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T12:51:41Z",
+      "launchpad": "pumpswap",
+      "pool": "2X46c1c8hZRTe297Wg6hRjqf1eYrw9Rsv6gPBMd8t4ne",
+      "price_launch_usd": 3.923555556325374e-05,
+      "snapshots": {},
+      "token": "QI"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T14:50:07Z",
+      "launchpad": "pumpswap",
+      "pool": "2ynAYrxtFjyXPkdzBhkcshcVSRuCNiaHNvMhtGfDiZxn",
+      "price_launch_usd": 6.268089015484556e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 0.016544776920600704,
+          "txns_24h": null,
+          "volume_24h_usd": 99.20832572624201
+        }
+      },
+      "token": "UBF"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T22:03:56Z",
+      "launchpad": "pumpswap",
+      "pool": "34MTHkWZ26pTFVMi5KU3YTRHENoa5CxPSKqYN9oEn8zR",
+      "price_launch_usd": 2.487468161495017e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.8199331446856983e-05,
+          "txns_24h": null,
+          "volume_24h_usd": 165233.82477727777
+        }
+      },
+      "token": "Singularity"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T12:39:48Z",
+      "launchpad": "pumpswap",
+      "pool": "3LVFiP94SwHMoNC8i2ucDMvSFcSUxPbGbJxEnUE3Xuyj",
+      "price_launch_usd": 2.7551892166476558e-05,
+      "snapshots": {},
+      "token": "QI"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T20:27:15Z",
+      "launchpad": "pumpswap",
+      "pool": "3MhTzRMtsYp9v2zvkZsyrSUrX6kCkfcDqcKPqNW7kRt2",
+      "price_launch_usd": 2.7055462218142725e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.245860616044819e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 26.38710556520044
+        }
+      },
+      "token": "GRILLBILL"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T21:58:59Z",
+      "launchpad": "pumpswap",
+      "pool": "3Q3o4xEczKh6TuHwX86ouzjPM7JKNvw6TAd8wiBjuTKs",
+      "price_launch_usd": 8.464895432430337e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.2703008406590209e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 176939.7997230828
+        }
+      },
+      "token": "WBTC"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T12:19:04Z",
+      "launchpad": "pumpswap",
+      "pool": "3fA7b82Mk9cbfnZc6DqdwNkcmRTKQ6LiRo3R5qZ6tYst",
+      "price_launch_usd": 6.252723146613728e-05,
+      "snapshots": {},
+      "token": "MOTES"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T12:26:48Z",
+      "launchpad": "pumpswap",
+      "pool": "44L49U6GBnBwDG56TmePHC2k4m6gL291hyR3iLfJ1V4P",
+      "price_launch_usd": 3.555817442930116e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 4.334599908167587e-05,
+          "txns_24h": null,
+          "volume_24h_usd": 200757.03272670822
+        }
+      },
+      "token": "QROLL"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T15:04:55Z",
+      "launchpad": "pumpswap",
+      "pool": "4MFj2vBivXaDyAufA4caYyijc6RXrAGCgHRLdo4nd1zt",
+      "price_launch_usd": 3.964625177364456e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.4532488821513455e-05,
+          "txns_24h": null,
+          "volume_24h_usd": 34693.35283462393
+        }
+      },
+      "token": "Clavicular"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T13:28:44Z",
+      "launchpad": "pumpswap",
+      "pool": "4awgpVnqTpDwf36kRExPdjjojE8rtFhFPMpXRGKnr2cF",
+      "price_launch_usd": 7.374101559576716e-05,
+      "snapshots": {},
+      "token": "月球币"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T21:58:50Z",
+      "launchpad": "pumpswap",
+      "pool": "4kgkCSdhuAVs4uH9Qq3fQk8tU81kMxKB5mq4tF86ykYj",
+      "price_launch_usd": 2.580878089867542e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.2235901153482835e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 83326.56633053167
+        }
+      },
+      "token": "DIMBULL"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T13:48:48Z",
+      "launchpad": "orca",
+      "pool": "4vRtj8J6bpacNX4uM3ZpfhuvMduugnEp2h7bv6Xe1H6x",
+      "price_launch_usd": 0.00019612935862784882,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 0.0006038062933908084,
+          "txns_24h": null,
+          "volume_24h_usd": 87115.54227009127
+        }
+      },
+      "token": "Blip"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T14:59:32Z",
+      "launchpad": "pumpswap",
+      "pool": "57zmvN82iG2FyiWYmeaReTMGTL38pUqp2ujso6NnTUXf",
+      "price_launch_usd": 7.377167371001147e-05,
+      "snapshots": {},
+      "token": "mimi"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T19:29:06Z",
+      "launchpad": "pumpswap",
+      "pool": "5P4kp6EUukNCc8Js49K2WEzv1cg2JVkevqyM8g4ZHsr8",
+      "price_launch_usd": 6.192496198183532e-05,
+      "snapshots": {},
+      "token": "GAYTES"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T16:51:50Z",
+      "launchpad": "pumpswap",
+      "pool": "5Yr8vab3UUM5LN1XoCLe29z4WXM9Ve2HDQ2Z1kZpy8Mj",
+      "price_launch_usd": 2.5976499190719333e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 0.0051477842215376015,
+          "txns_24h": null,
+          "volume_24h_usd": 90308.6990635593
+        }
+      },
+      "token": "Blip"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T03:11:13Z",
+      "launchpad": "pumpswap",
+      "pool": "5fQaMNMbciVLQYC6AQBfaP6rSyxEFhE62UhtsXVkcZxY",
+      "price_launch_usd": 9.607785374422577e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.895089479230991e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 175446.8635312059
+        }
+      },
+      "token": "qrBTC"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T23:20:38Z",
+      "launchpad": "pumpswap",
+      "pool": "68Bxc8QLUaw9F8mN59wJExqfisrNWBLZFoskWQ9XK8SN",
+      "price_launch_usd": 2.7180393584555695e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.2259612911457177e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 26380.63658061802
+        }
+      },
+      "token": "GTAVI"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T17:50:19Z",
+      "launchpad": "pumpswap",
+      "pool": "6Jhr6rW8rMq6iwbYYZ9JTTs8u9BJLPJzcVdUN2oqgLoT",
+      "price_launch_usd": 3.3007789469455505e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 2.6139988346798197e-05,
+          "txns_24h": null,
+          "volume_24h_usd": 0.0007628743382586096
+        }
+      },
+      "token": "Blip"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T13:44:41Z",
+      "launchpad": "pumpswap",
+      "pool": "6foAK1RRaZWW5Y8BkYsTXaLJnLVxq252GsbTQCyPbChE",
+      "price_launch_usd": 2.4979061190673496e-05,
+      "snapshots": {},
+      "token": "NVIDIA"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T04:08:49Z",
+      "launchpad": "meteora-dlmm-pro",
+      "pool": "6p6zH1M1EpeSVF9Hj6zfRJArhnEfEaR5adfoR9v8GEmZ",
+      "price_launch_usd": 44332.10122465959,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 47637.24197681757,
+          "txns_24h": null,
+          "volume_24h_usd": 147134.53957438908
+        }
+      },
+      "token": "WBTC"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T07:12:05Z",
+      "launchpad": "pumpswap",
+      "pool": "6uMuUwjxGt7qiYUGeEFYZ2t8NqNJL5zXBVV3PDQETdMS",
+      "price_launch_usd": 2.431790421137528e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.1855275504587585e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 283514.9955611603
+        }
+      },
+      "token": "ACR"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T15:06:08Z",
+      "launchpad": "pumpswap",
+      "pool": "7FkZ9UsqMU9YvWNZPpZNXWiMrakRCsK3kSW6LKgzd4Eu",
+      "price_launch_usd": 3.300428682633126e-06,
+      "snapshots": {},
+      "token": "Buffett"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T14:04:00Z",
+      "launchpad": "pumpswap",
+      "pool": "7STmJwxNC4K25B1f7qiqMiA3BusFMB7H8u7QGVWUHiZe",
+      "price_launch_usd": 2.507411778779625e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 4.17319365236537e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 15041.302442832422
+        }
+      },
+      "token": "Orion"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T15:59:25Z",
+      "launchpad": "pumpswap",
+      "pool": "7gmnUANhtiABskv236ofaTHXmfVqQ1Wc5RvTtrd8QMpZ",
+      "price_launch_usd": 2.5680711786384056e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.2524969009147327e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 1.4912548116088167
+        }
+      },
+      "token": "SOL2.0"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T23:52:43Z",
+      "launchpad": "pumpswap",
+      "pool": "7sq23aTEuzzbB7ba9A688k5exswmrjF1Ke2WKtjYLdFW",
+      "price_launch_usd": 6.283323145144467e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 3.329692997768223e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 2253556.603904372
+        }
+      },
+      "token": "ECSTASY"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T17:36:25Z",
+      "launchpad": "pumpswap",
+      "pool": "8F1iYccsWAxqthzeYSRfxYgUhcNb1osN4d2KXwiNhzpy",
+      "price_launch_usd": 7.933713876578577e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.3017764520036561e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 19.371741904439144
+        }
+      },
+      "token": "PQC"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T13:01:30Z",
+      "launchpad": "pumpswap",
+      "pool": "8PGGLn2dtqMiTsYuy91HMGc9RWrZquAFTtUPhBLsCh4S",
+      "price_launch_usd": 2.551077234924768e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 0.0270936676532798,
+          "txns_24h": null,
+          "volume_24h_usd": 46690.33978930346
+        }
+      },
+      "token": "NOAF"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T04:03:42Z",
+      "launchpad": "pumpswap",
+      "pool": "8S87FDn8EPKaPsZUMgV4PTbFLzEtnSZk4VCgYgvR3mcV",
+      "price_launch_usd": 9.00233243338308e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 2.6080519126776045e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 30.718280435929795
+        }
+      },
+      "token": "PMC"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T13:52:55Z",
+      "launchpad": "pumpswap",
+      "pool": "8gcNQD4FmBKCWgsr9zitTJLwy8obYVHYc3Kz4tEvxqi",
+      "price_launch_usd": 2.523818071099007e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.182661361590393e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 0.8086737843342354
+        }
+      },
+      "token": "QBRO"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T20:47:50Z",
+      "launchpad": "pumpswap",
+      "pool": "8uBVrTfkwG2rDPKnRoe88q1hPcb3CG5mX9MeDb5HCWqW",
+      "price_launch_usd": 2.8199777191902596e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.200322386617758e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 10.681939321301517
+        }
+      },
+      "token": "huang"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T20:09:10Z",
+      "launchpad": "pumpswap",
+      "pool": "8utrVtpivgLm4pR9KRaQkpVsa4jgjjsEMLrHpdDMmTN4",
+      "price_launch_usd": 2.572999936988705e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.1850258172694173e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 0.016114863823326567
+        }
+      },
+      "token": "Gemini"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T17:11:31Z",
+      "launchpad": "pumpswap",
+      "pool": "9KU1S9UT4VAy5jRGaA1NAbfjJzfudQvCekkKJoGYusUF",
+      "price_launch_usd": 3.158452997110231e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.4541944086599026e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 245526.5558552078
+        }
+      },
+      "token": "NYSE"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T17:35:51Z",
+      "launchpad": "pumpswap",
+      "pool": "9rAy1i1YT2VYbi2YTPWAcehWvSrWDWf6idBdiGGKaKBK",
+      "price_launch_usd": 7.403000641281512e-05,
+      "snapshots": {},
+      "token": "CON"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T12:15:37Z",
+      "launchpad": "pumpswap",
+      "pool": "A6fkqN4Fpso9WGNDo8dGB3UdUF8bFdW1Cw6FLFCpCoZC",
+      "price_launch_usd": 2.4929370889266827e-05,
+      "snapshots": {},
+      "token": "MrBeast"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T14:19:57Z",
+      "launchpad": "pumpswap",
+      "pool": "AUehrmuCrTBtNg7iqjjtb4FWSFeQdJeM3GjK7BVnp6WK",
+      "price_launch_usd": 4.2908951530421747e-07,
+      "snapshots": {},
+      "token": "FIGHT"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T18:49:18Z",
+      "launchpad": "pumpswap",
+      "pool": "AVjEFQbiFxjocyJLR8b9vH1KejG8Hudrc5DcmwfdFvPe",
+      "price_launch_usd": 2.6981508931840902e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.1965849568714878e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 1.09539299793919
+        }
+      },
+      "token": "QTC"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T14:15:26Z",
+      "launchpad": "pumpswap",
+      "pool": "AfQVHSdYHyp74torkYbRejgiedJ45Sd7mC1A3i9gvLLm",
+      "price_launch_usd": 7.311710154986128e-05,
+      "snapshots": {},
+      "token": "Orion"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T19:46:03Z",
+      "launchpad": "pumpswap",
+      "pool": "ApXN5FSMMPsFfhzxTQsSG1GXu2QbEB2BDkV5UNMPCrdN",
+      "price_launch_usd": 3.89674993472933e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.0905560032897037e-05,
+          "txns_24h": null,
+          "volume_24h_usd": 21468.482358835598
+        }
+      },
+      "token": "LAURA"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T22:12:19Z",
+      "launchpad": "pumpswap",
+      "pool": "B9XJNJJ4YnwziZ91UpA89Lusx55VbUiEaKRktYyjbEZg",
+      "price_launch_usd": 2.717149498249362e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 6.5298528610662e-05,
+          "txns_24h": null,
+          "volume_24h_usd": 252745.2448967137
+        }
+      },
+      "token": "Cockroach"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T07:32:00Z",
+      "launchpad": "pumpswap",
+      "pool": "BNBnbd2KCBuR2bEd11QooBrD2qRUjJYP9ntXHJPGgBSw",
+      "price_launch_usd": 2.4510391056812875e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.2306299952198743e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 16812.771839528596
+        }
+      },
+      "token": "GEP"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T16:16:10Z",
+      "launchpad": "pumpswap",
+      "pool": "BT9CYgrz6knHLL1y3zwktERmX4MeKvbqisNvPRVwjXT8",
+      "price_launch_usd": 4.80835822130631e-05,
+      "snapshots": {},
+      "token": "PUMP"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T14:18:08Z",
+      "launchpad": "pumpswap",
+      "pool": "Bnp6NKEP8zf7pwWZN1WBYnwRu16a9uWY2hDeUVSTHZtu",
+      "price_launch_usd": 6.195681197804264e-05,
+      "snapshots": {},
+      "token": "Orion"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T18:54:30Z",
+      "launchpad": "pumpswap",
+      "pool": "C6UE2uSvWu9oHg7jBwimUWevXZAmmGdjxUNDyfD1GLdk",
+      "price_launch_usd": 2.779619870636775e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.1868266301357453e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 0.4927454247843506
+        }
+      },
+      "token": "P=NIS"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T12:09:08Z",
+      "launchpad": "pumpswap",
+      "pool": "CQdchHLEmyJG5rLo2aBwWtquNVyDPgAEJUeowwBWWmsg",
+      "price_launch_usd": 2.5769365512572835e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.1927978126615869e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 0.5458349860819194
+        }
+      },
+      "token": "Jesus"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T22:51:32Z",
+      "launchpad": "pumpswap",
+      "pool": "Cwq8RqTFTMYsedkVbwQXAoHFmDMGmuvAN8WkB4JfdAFY",
+      "price_launch_usd": 6.27013741040399e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 2.5627997158961325e-08,
+          "txns_24h": null,
+          "volume_24h_usd": 3061748.0001434376
+        }
+      },
+      "token": "QRL"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T19:52:03Z",
+      "launchpad": "pumpswap",
+      "pool": "D3XbdCvmeGQcWKJK9rPFChuVdkh1p3Y3kDfESRRNcW34",
+      "price_launch_usd": 2.5586694502878847e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.1916653043364896e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 0.18318836194084426
+        }
+      },
+      "token": "SpaceX"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T12:32:46Z",
+      "launchpad": "pumpswap",
+      "pool": "D4qArucUHR41qQQssNp3LM9QNQSyVQDhLzDnffJxxWMJ",
+      "price_launch_usd": 4.9719270472708964e-05,
+      "snapshots": {},
+      "token": "VIDA"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T22:49:51Z",
+      "launchpad": "pumpswap",
+      "pool": "DCgP74AFBeKecVb4sMeXjoth3nsj6e6NDED7zkkqpLqS",
+      "price_launch_usd": 3.941596637700963e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 2.1240473933864142e-05,
+          "txns_24h": null,
+          "volume_24h_usd": 358583.22026701533
+        }
+      },
+      "token": "ECSTASY"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T21:01:25Z",
+      "launchpad": "pumpswap",
+      "pool": "DPZE4nCeJr73Gi7PeVtxgRfAaqZkMHYLiQAZ1h4apdSG",
+      "price_launch_usd": 4.457043230887343e-05,
+      "snapshots": {},
+      "token": "QRL"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T22:49:30Z",
+      "launchpad": "pumpswap",
+      "pool": "DdqXfT7ub9b5KJh4RrfBYxCLmVaGCkZFpuR5MwoS64M8",
+      "price_launch_usd": 4.2740222804215943e-07,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.330208999179739e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 3555438.944901701
+        }
+      },
+      "token": "FIGHT"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T18:08:32Z",
+      "launchpad": "pumpswap",
+      "pool": "DxPNdhCkfurvU3jYTedZgoSvCu6AcP7YD8DvCbpNSr9Q",
+      "price_launch_usd": 3.7304764832035765e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 2.588055853356585e-05,
+          "txns_24h": null,
+          "volume_24h_usd": 0.0011452812022651616
+        }
+      },
+      "token": "SI"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T11:54:38Z",
+      "launchpad": "pumpswap",
+      "pool": "E6mw45bZTZFqyZg6FMq8wCTzykKfzPSHvieRcjDExnUJ",
+      "price_launch_usd": 7.200181520312438e-05,
+      "snapshots": {},
+      "token": "FEPE"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T17:07:23Z",
+      "launchpad": "pumpswap",
+      "pool": "EFkAktqfHeN1Ldmbyp78AoFUzLtPXNGLCM6C7hYntQzX",
+      "price_launch_usd": 6.90280656928855e-05,
+      "snapshots": {},
+      "token": "MOTES"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T16:33:53Z",
+      "launchpad": "pumpswap",
+      "pool": "EPuk7hjWtftHcW56aW7MphGWayLsXY7TA7K6s5zRLAYN",
+      "price_launch_usd": 2.7096790594875014e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.2486051865377045e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 0.10470455016046096
+        }
+      },
+      "token": "Warren"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T21:45:40Z",
+      "launchpad": "pumpswap",
+      "pool": "Ef7zs2QhhBdNm6yJSoYktfew84uHeJGUY96gcsZm9Nne",
+      "price_launch_usd": 4.788969355382284e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 0.00010947147210352328,
+          "txns_24h": null,
+          "volume_24h_usd": 4479718.974138999
+        }
+      },
+      "token": "LAURA"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T17:58:10Z",
+      "launchpad": "pumpswap",
+      "pool": "FAZPxsEyRuq9NMWYAz1agBwxLXK5cCCm3fWRnwDrqGG9",
+      "price_launch_usd": 2.0679828156229177e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 2.182842601540824e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 665.9722662559775
+        }
+      },
+      "token": "Optus"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T18:06:40Z",
+      "launchpad": "pumpswap",
+      "pool": "FMWtE6yVziNdk3vSkVn6VpWNp7eYSg7mq8SJQiHh9NxY",
+      "price_launch_usd": 3.6588140379081815e-05,
+      "snapshots": {},
+      "token": "ACR"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T19:26:53Z",
+      "launchpad": "pumpswap",
+      "pool": "FPNKbYKyS4ycsLbxmsJJxCcodU9htPQ2iYd1qfRAmUuD",
+      "price_launch_usd": 2.5589912733254332e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.1920655643170853e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 1.2457293130923413
+        }
+      },
+      "token": "TikTok US"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T16:27:55Z",
+      "launchpad": "pumpswap",
+      "pool": "FTZmd7Nt7FRdRcqeAdWhsEZPs5crWJ9NBc7VKNQv7jBi",
+      "price_launch_usd": 2.671228781525018e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.2100717974285823e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 0.6195631584074348
+        }
+      },
+      "token": "GTA 6"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T17:38:05Z",
+      "launchpad": "pumpswap",
+      "pool": "G4h6vA63ToWN8hNdj5XgAjZTTurWahSfUeC7TpbXS1AF",
+      "price_launch_usd": 5.596047784584995e-05,
+      "snapshots": {},
+      "token": "QRL"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T16:50:18Z",
+      "launchpad": "pumpswap",
+      "pool": "GH4aGEi8f9NR2BH1tnhaQD3KyxNr4Nz2KpCugEfBN5uq",
+      "price_launch_usd": 2.7257570978657736e-05,
+      "snapshots": {},
+      "token": "MPC"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T14:33:33Z",
+      "launchpad": "pumpswap",
+      "pool": "GjJRge1YKpkghn7ok8VyPnH4GEJ6wqkCmMthK1V72NZT",
+      "price_launch_usd": 2.7659617581640525e-05,
+      "snapshots": {},
+      "token": "Orion"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T15:30:31Z",
+      "launchpad": "pumpswap",
+      "pool": "GuMTrhCwWrvQ39MgW2BP1mBk4hELT4uzY5NGkoSxskQj",
+      "price_launch_usd": 4.5733594421302894e-05,
+      "snapshots": {},
+      "token": "Clavicular"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T19:47:11Z",
+      "launchpad": "pumpswap",
+      "pool": "GuQsbRtgjucbFG21wyvHMAC9zTPSdPJsHS96XoLHt2Rt",
+      "price_launch_usd": 4.0409076361380624e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.696520431205357e-05,
+          "txns_24h": null,
+          "volume_24h_usd": 43310.40970786155
+        }
+      },
+      "token": "LAURA"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T13:27:03Z",
+      "launchpad": "pumpswap",
+      "pool": "GwdArMsVpqTUmsLmpxBjEHW4EaYNsYYPNSYyhcVtYKXQ",
+      "price_launch_usd": 4.5225683095362645e-05,
+      "snapshots": {},
+      "token": "FLY"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T19:59:14Z",
+      "launchpad": "pumpswap",
+      "pool": "H5vspLFriCFbccoD3VGDbrvWxJMzpTPym5t4MCxZj1R3",
+      "price_launch_usd": 0.0002562006930826311,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.9576437159041157e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 58.51789111305136
+        }
+      },
+      "token": "USAID"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T13:09:10Z",
+      "launchpad": "pumpswap",
+      "pool": "Hf5xzhLU9DSdug8rU7CzNhZuzpU7WQZNrZVzFLCNh3Ho",
+      "price_launch_usd": 5.8085728180503855e-05,
+      "snapshots": {},
+      "token": "QRL"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T15:54:29Z",
+      "launchpad": "pumpswap",
+      "pool": "J9x6s1xCmQbemTEd2YpY7QNEeoZU9D8Xv5JQiFrjeNEy",
+      "price_launch_usd": 2.6537624164542056e-05,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 1.1846261902526138e-06,
+          "txns_24h": null,
+          "volume_24h_usd": 0.01715139081158582
+        }
+      },
+      "token": "FIGHT"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T20:29:49Z",
+      "launchpad": "pumpswap",
+      "pool": "Rk4k5b26vacw5ZtGS9fWUscTBaoaay812vNKWgebp6j",
+      "price_launch_usd": 0.00010307779011781296,
+      "snapshots": {},
+      "token": "LAURA"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T16:41:20Z",
+      "launchpad": "pumpswap",
+      "pool": "S6WKaRJYjf5iDr8gDKu3PcCH6KirpejF9Jsj7vBNmxc",
+      "price_launch_usd": 6.433992025525845e-05,
+      "snapshots": {},
+      "token": "Nasduck"
+    },
+    {
+      "launch_price_source": "bar_on_launch_day",
+      "launched_at": "2026-12-06T04:08:48Z",
+      "launchpad": "meteora-dlmm-pro",
+      "pool": "sSi8HJkcX4oPSB2fkEUCZYG58QYcinEmp3BpbtrwDRQ",
+      "price_launch_usd": 44198.793262746476,
+      "snapshots": {
+        "d1": {
+          "liquidity_usd": null,
+          "price_usd": 47660.15413840736,
+          "txns_24h": null,
+          "volume_24h_usd": 208268.53174179548
+        }
+      },
+      "token": "WBTC"
+    }
+  ],
+  "source": "geckoterminal",
+  "window": {
+    "end": "2026-12-06",
+    "network": "solana",
+    "start": "2026-12-06"
+  }
+}

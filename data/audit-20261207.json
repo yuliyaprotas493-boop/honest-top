@@ -1,0 +1,921 @@
+{
+  "cohort": {
+    "dead_share": 0.657895,
+    "n": 76,
+    "n_alive": 26,
+    "n_dead": 50,
+    "window": {
+      "end": "2026-12-06",
+      "network": "solana",
+      "start": "2026-12-06"
+    }
+  },
+  "cohort_mean": 19.56315,
+  "cohort_median": -0.956036,
+  "dead_share": 0.657895,
+  "distribution": {
+    "buckets": [
+      "-100%（归零/死亡）",
+      "-100% ~ -50%",
+      "-50% ~ 0%",
+      "0% ~ +100%",
+      "+100% ~ +500%",
+      "+500% 以上"
+    ],
+    "full_cohort": [
+      29,
+      31,
+      4,
+      3,
+      5,
+      4
+    ],
+    "survivors_only": [
+      0,
+      13,
+      2,
+      3,
+      5,
+      3
+    ]
+  },
+  "down_half_share": 0.789474,
+  "entries": [
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T13:01:30Z",
+      "launchpad": "pumpswap",
+      "pool": "8PGGLn2dtqMiTsYuy91HMGc9RWrZquAFTtUPhBLsCh4S",
+      "rank": 1,
+      "return_age": 1061.048114,
+      "token": "NOAF"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T14:50:07Z",
+      "launchpad": "pumpswap",
+      "pool": "2ynAYrxtFjyXPkdzBhkcshcVSRuCNiaHNvMhtGfDiZxn",
+      "rank": 2,
+      "return_age": 262.952488,
+      "token": "UBF"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T16:51:50Z",
+      "launchpad": "pumpswap",
+      "pool": "5Yr8vab3UUM5LN1XoCLe29z4WXM9Ve2HDQ2Z1kZpy8Mj",
+      "rank": 3,
+      "return_age": 197.170823,
+      "token": "Blip"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T12:26:44Z",
+      "launchpad": "pumpswap",
+      "pool": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+      "rank": 4,
+      "return_age": 15.455663,
+      "token": "Blip"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T22:49:30Z",
+      "launchpad": "pumpswap",
+      "pool": "DdqXfT7ub9b5KJh4RrfBYxCLmVaGCkZFpuR5MwoS64M8",
+      "rank": 5,
+      "return_age": 2.112312,
+      "token": "FIGHT"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T13:48:48Z",
+      "launchpad": "orca",
+      "pool": "4vRtj8J6bpacNX4uM3ZpfhuvMduugnEp2h7bv6Xe1H6x",
+      "rank": 6,
+      "return_age": 2.078612,
+      "token": "Blip"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T19:27:12Z",
+      "launchpad": "pumpswap",
+      "pool": "2UCPWa1iZ17wPYkcLEARFwcpWKVDC4keacDXsE2zm3SD",
+      "rank": 7,
+      "return_age": 1.810905,
+      "token": "MONA"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T22:12:19Z",
+      "launchpad": "pumpswap",
+      "pool": "B9XJNJJ4YnwziZ91UpA89Lusx55VbUiEaKRktYyjbEZg",
+      "rank": 8,
+      "return_age": 1.4032,
+      "token": "Cockroach"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T21:45:40Z",
+      "launchpad": "pumpswap",
+      "pool": "Ef7zs2QhhBdNm6yJSoYktfew84uHeJGUY96gcsZm9Nne",
+      "rank": 9,
+      "return_age": 1.285909,
+      "token": "LAURA"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T12:26:48Z",
+      "launchpad": "pumpswap",
+      "pool": "44L49U6GBnBwDG56TmePHC2k4m6gL291hyR3iLfJ1V4P",
+      "rank": 10,
+      "return_age": 0.219016,
+      "token": "QROLL"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T04:08:48Z",
+      "launchpad": "meteora-dlmm-pro",
+      "pool": "sSi8HJkcX4oPSB2fkEUCZYG58QYcinEmp3BpbtrwDRQ",
+      "rank": 11,
+      "return_age": 0.078313,
+      "token": "WBTC"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T04:08:49Z",
+      "launchpad": "meteora-dlmm-pro",
+      "pool": "6p6zH1M1EpeSVF9Hj6zfRJArhnEfEaR5adfoR9v8GEmZ",
+      "rank": 12,
+      "return_age": 0.074554,
+      "token": "WBTC"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T17:50:19Z",
+      "launchpad": "pumpswap",
+      "pool": "6Jhr6rW8rMq6iwbYYZ9JTTs8u9BJLPJzcVdUN2oqgLoT",
+      "rank": 13,
+      "return_age": -0.208066,
+      "token": "Blip"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T22:03:56Z",
+      "launchpad": "pumpswap",
+      "pool": "34MTHkWZ26pTFVMi5KU3YTRHENoa5CxPSKqYN9oEn8zR",
+      "rank": 14,
+      "return_age": -0.268359,
+      "token": "Singularity"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T18:08:32Z",
+      "launchpad": "pumpswap",
+      "pool": "DxPNdhCkfurvU3jYTedZgoSvCu6AcP7YD8DvCbpNSr9Q",
+      "rank": 15,
+      "return_age": -0.30624,
+      "token": "SI"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T22:49:51Z",
+      "launchpad": "pumpswap",
+      "pool": "DCgP74AFBeKecVb4sMeXjoth3nsj6e6NDED7zkkqpLqS",
+      "rank": 16,
+      "return_age": -0.46112,
+      "token": "ECSTASY"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T19:47:11Z",
+      "launchpad": "pumpswap",
+      "pool": "GuQsbRtgjucbFG21wyvHMAC9zTPSdPJsHS96XoLHt2Rt",
+      "rank": 17,
+      "return_age": -0.580164,
+      "token": "LAURA"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T15:04:55Z",
+      "launchpad": "pumpswap",
+      "pool": "4MFj2vBivXaDyAufA4caYyijc6RXrAGCgHRLdo4nd1zt",
+      "rank": 18,
+      "return_age": -0.633446,
+      "token": "Clavicular"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T19:46:03Z",
+      "launchpad": "pumpswap",
+      "pool": "ApXN5FSMMPsFfhzxTQsSG1GXu2QbEB2BDkV5UNMPCrdN",
+      "rank": 19,
+      "return_age": -0.720137,
+      "token": "LAURA"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T14:04:00Z",
+      "launchpad": "pumpswap",
+      "pool": "7STmJwxNC4K25B1f7qiqMiA3BusFMB7H8u7QGVWUHiZe",
+      "rank": 20,
+      "return_age": -0.833566,
+      "token": "Orion"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T17:58:10Z",
+      "launchpad": "pumpswap",
+      "pool": "FAZPxsEyRuq9NMWYAz1agBwxLXK5cCCm3fWRnwDrqGG9",
+      "rank": 21,
+      "return_age": -0.894446,
+      "token": "Optus"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T23:52:43Z",
+      "launchpad": "pumpswap",
+      "pool": "7sq23aTEuzzbB7ba9A688k5exswmrjF1Ke2WKtjYLdFW",
+      "rank": 22,
+      "return_age": -0.947007,
+      "token": "ECSTASY"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T07:32:00Z",
+      "launchpad": "pumpswap",
+      "pool": "BNBnbd2KCBuR2bEd11QooBrD2qRUjJYP9ntXHJPGgBSw",
+      "rank": 23,
+      "return_age": -0.949791,
+      "token": "GEP"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T15:59:25Z",
+      "launchpad": "pumpswap",
+      "pool": "7gmnUANhtiABskv236ofaTHXmfVqQ1Wc5RvTtrd8QMpZ",
+      "rank": 24,
+      "return_age": -0.951228,
+      "token": "SOL2.0"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T07:12:05Z",
+      "launchpad": "pumpswap",
+      "pool": "6uMuUwjxGt7qiYUGeEFYZ2t8NqNJL5zXBVV3PDQETdMS",
+      "rank": 25,
+      "return_age": -0.951249,
+      "token": "ACR"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T21:58:50Z",
+      "launchpad": "pumpswap",
+      "pool": "4kgkCSdhuAVs4uH9Qq3fQk8tU81kMxKB5mq4tF86ykYj",
+      "rank": 26,
+      "return_age": -0.95259,
+      "token": "DIMBULL"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T13:52:55Z",
+      "launchpad": "pumpswap",
+      "pool": "8gcNQD4FmBKCWgsr9zitTJLwy8obYVHYc3Kz4tEvxqi",
+      "rank": 27,
+      "return_age": -0.95314,
+      "token": "QBRO"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T19:26:53Z",
+      "launchpad": "pumpswap",
+      "pool": "FPNKbYKyS4ycsLbxmsJJxCcodU9htPQ2iYd1qfRAmUuD",
+      "rank": 28,
+      "return_age": -0.953417,
+      "token": "TikTok US"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T19:52:03Z",
+      "launchpad": "pumpswap",
+      "pool": "D3XbdCvmeGQcWKJK9rPFChuVdkh1p3Y3kDfESRRNcW34",
+      "rank": 29,
+      "return_age": -0.953426,
+      "token": "SpaceX"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T12:09:08Z",
+      "launchpad": "pumpswap",
+      "pool": "CQdchHLEmyJG5rLo2aBwWtquNVyDPgAEJUeowwBWWmsg",
+      "rank": 30,
+      "return_age": -0.953713,
+      "token": "Jesus"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T16:33:53Z",
+      "launchpad": "pumpswap",
+      "pool": "EPuk7hjWtftHcW56aW7MphGWayLsXY7TA7K6s5zRLAYN",
+      "rank": 31,
+      "return_age": -0.953921,
+      "token": "Warren"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T20:09:10Z",
+      "launchpad": "pumpswap",
+      "pool": "8utrVtpivgLm4pR9KRaQkpVsa4jgjjsEMLrHpdDMmTN4",
+      "rank": 32,
+      "return_age": -0.953944,
+      "token": "Gemini"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T20:27:15Z",
+      "launchpad": "pumpswap",
+      "pool": "3MhTzRMtsYp9v2zvkZsyrSUrX6kCkfcDqcKPqNW7kRt2",
+      "rank": 33,
+      "return_age": -0.953952,
+      "token": "GRILLBILL"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T17:11:31Z",
+      "launchpad": "pumpswap",
+      "pool": "9KU1S9UT4VAy5jRGaA1NAbfjJzfudQvCekkKJoGYusUF",
+      "rank": 34,
+      "return_age": -0.953959,
+      "token": "NYSE"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T16:27:55Z",
+      "launchpad": "pumpswap",
+      "pool": "FTZmd7Nt7FRdRcqeAdWhsEZPs5crWJ9NBc7VKNQv7jBi",
+      "rank": 35,
+      "return_age": -0.9547,
+      "token": "GTA 6"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T23:20:38Z",
+      "launchpad": "pumpswap",
+      "pool": "68Bxc8QLUaw9F8mN59wJExqfisrNWBLZFoskWQ9XK8SN",
+      "rank": 36,
+      "return_age": -0.954895,
+      "token": "GTAVI"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T15:54:29Z",
+      "launchpad": "pumpswap",
+      "pool": "J9x6s1xCmQbemTEd2YpY7QNEeoZU9D8Xv5JQiFrjeNEy",
+      "rank": 37,
+      "return_age": -0.955361,
+      "token": "FIGHT"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T18:49:18Z",
+      "launchpad": "pumpswap",
+      "pool": "AVjEFQbiFxjocyJLR8b9vH1KejG8Hudrc5DcmwfdFvPe",
+      "rank": 38,
+      "return_age": -0.955652,
+      "token": "QTC"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T14:06:33Z",
+      "launchpad": "pumpswap",
+      "pool": "2KwxtmbA8brd3HKLWruXcJcBmcDGgmvPDGrLzPQ225qd",
+      "rank": 39,
+      "return_age": -0.956421,
+      "token": "P=NIS"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T18:54:30Z",
+      "launchpad": "pumpswap",
+      "pool": "C6UE2uSvWu9oHg7jBwimUWevXZAmmGdjxUNDyfD1GLdk",
+      "rank": 40,
+      "return_age": -0.957303,
+      "token": "P=NIS"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T20:47:50Z",
+      "launchpad": "pumpswap",
+      "pool": "8uBVrTfkwG2rDPKnRoe88q1hPcb3CG5mX9MeDb5HCWqW",
+      "rank": 41,
+      "return_age": -0.957435,
+      "token": "huang"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T04:03:42Z",
+      "launchpad": "pumpswap",
+      "pool": "8S87FDn8EPKaPsZUMgV4PTbFLzEtnSZk4VCgYgvR3mcV",
+      "rank": 42,
+      "return_age": -0.971029,
+      "token": "PMC"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T03:11:13Z",
+      "launchpad": "pumpswap",
+      "pool": "5fQaMNMbciVLQYC6AQBfaP6rSyxEFhE62UhtsXVkcZxY",
+      "rank": 43,
+      "return_age": -0.980275,
+      "token": "qrBTC"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T17:36:25Z",
+      "launchpad": "pumpswap",
+      "pool": "8F1iYccsWAxqthzeYSRfxYgUhcNb1osN4d2KXwiNhzpy",
+      "rank": 44,
+      "return_age": -0.983592,
+      "token": "PQC"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T21:58:59Z",
+      "launchpad": "pumpswap",
+      "pool": "3Q3o4xEczKh6TuHwX86ouzjPM7JKNvw6TAd8wiBjuTKs",
+      "rank": 45,
+      "return_age": -0.984993,
+      "token": "WBTC"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T19:59:14Z",
+      "launchpad": "pumpswap",
+      "pool": "H5vspLFriCFbccoD3VGDbrvWxJMzpTPym5t4MCxZj1R3",
+      "rank": 46,
+      "return_age": -0.992359,
+      "token": "USAID"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-12-06T22:51:32Z",
+      "launchpad": "pumpswap",
+      "pool": "Cwq8RqTFTMYsedkVbwQXAoHFmDMGmuvAN8WkB4JfdAFY",
+      "rank": 47,
+      "return_age": -0.999591,
+      "token": "QRL"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T20:22:19Z",
+      "launchpad": "pumpswap",
+      "pool": "2JtLt8hxmMaDhqxnNjrT2YSynnYqW8jTwumApJTVAhZ5",
+      "rank": 48,
+      "return_age": -1.0,
+      "token": "LAURA"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T12:40:54Z",
+      "launchpad": "pumpswap",
+      "pool": "2QeUGJBo2KmUQbcteEewMiFubnMvfRnrqZDtNDJxQtDm",
+      "rank": 49,
+      "return_age": -1.0,
+      "token": "MRV"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T12:51:41Z",
+      "launchpad": "pumpswap",
+      "pool": "2X46c1c8hZRTe297Wg6hRjqf1eYrw9Rsv6gPBMd8t4ne",
+      "rank": 50,
+      "return_age": -1.0,
+      "token": "QI"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T12:39:48Z",
+      "launchpad": "pumpswap",
+      "pool": "3LVFiP94SwHMoNC8i2ucDMvSFcSUxPbGbJxEnUE3Xuyj",
+      "rank": 51,
+      "return_age": -1.0,
+      "token": "QI"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T12:19:04Z",
+      "launchpad": "pumpswap",
+      "pool": "3fA7b82Mk9cbfnZc6DqdwNkcmRTKQ6LiRo3R5qZ6tYst",
+      "rank": 52,
+      "return_age": -1.0,
+      "token": "MOTES"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T13:28:44Z",
+      "launchpad": "pumpswap",
+      "pool": "4awgpVnqTpDwf36kRExPdjjojE8rtFhFPMpXRGKnr2cF",
+      "rank": 53,
+      "return_age": -1.0,
+      "token": "月球币"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T14:59:32Z",
+      "launchpad": "pumpswap",
+      "pool": "57zmvN82iG2FyiWYmeaReTMGTL38pUqp2ujso6NnTUXf",
+      "rank": 54,
+      "return_age": -1.0,
+      "token": "mimi"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T19:29:06Z",
+      "launchpad": "pumpswap",
+      "pool": "5P4kp6EUukNCc8Js49K2WEzv1cg2JVkevqyM8g4ZHsr8",
+      "rank": 55,
+      "return_age": -1.0,
+      "token": "GAYTES"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T13:44:41Z",
+      "launchpad": "pumpswap",
+      "pool": "6foAK1RRaZWW5Y8BkYsTXaLJnLVxq252GsbTQCyPbChE",
+      "rank": 56,
+      "return_age": -1.0,
+      "token": "NVIDIA"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T15:06:08Z",
+      "launchpad": "pumpswap",
+      "pool": "7FkZ9UsqMU9YvWNZPpZNXWiMrakRCsK3kSW6LKgzd4Eu",
+      "rank": 57,
+      "return_age": -1.0,
+      "token": "Buffett"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T17:35:51Z",
+      "launchpad": "pumpswap",
+      "pool": "9rAy1i1YT2VYbi2YTPWAcehWvSrWDWf6idBdiGGKaKBK",
+      "rank": 58,
+      "return_age": -1.0,
+      "token": "CON"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T12:15:37Z",
+      "launchpad": "pumpswap",
+      "pool": "A6fkqN4Fpso9WGNDo8dGB3UdUF8bFdW1Cw6FLFCpCoZC",
+      "rank": 59,
+      "return_age": -1.0,
+      "token": "MrBeast"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T14:19:57Z",
+      "launchpad": "pumpswap",
+      "pool": "AUehrmuCrTBtNg7iqjjtb4FWSFeQdJeM3GjK7BVnp6WK",
+      "rank": 60,
+      "return_age": -1.0,
+      "token": "FIGHT"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T14:15:26Z",
+      "launchpad": "pumpswap",
+      "pool": "AfQVHSdYHyp74torkYbRejgiedJ45Sd7mC1A3i9gvLLm",
+      "rank": 61,
+      "return_age": -1.0,
+      "token": "Orion"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T16:16:10Z",
+      "launchpad": "pumpswap",
+      "pool": "BT9CYgrz6knHLL1y3zwktERmX4MeKvbqisNvPRVwjXT8",
+      "rank": 62,
+      "return_age": -1.0,
+      "token": "PUMP"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T14:18:08Z",
+      "launchpad": "pumpswap",
+      "pool": "Bnp6NKEP8zf7pwWZN1WBYnwRu16a9uWY2hDeUVSTHZtu",
+      "rank": 63,
+      "return_age": -1.0,
+      "token": "Orion"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T12:32:46Z",
+      "launchpad": "pumpswap",
+      "pool": "D4qArucUHR41qQQssNp3LM9QNQSyVQDhLzDnffJxxWMJ",
+      "rank": 64,
+      "return_age": -1.0,
+      "token": "VIDA"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T21:01:25Z",
+      "launchpad": "pumpswap",
+      "pool": "DPZE4nCeJr73Gi7PeVtxgRfAaqZkMHYLiQAZ1h4apdSG",
+      "rank": 65,
+      "return_age": -1.0,
+      "token": "QRL"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T11:54:38Z",
+      "launchpad": "pumpswap",
+      "pool": "E6mw45bZTZFqyZg6FMq8wCTzykKfzPSHvieRcjDExnUJ",
+      "rank": 66,
+      "return_age": -1.0,
+      "token": "FEPE"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T17:07:23Z",
+      "launchpad": "pumpswap",
+      "pool": "EFkAktqfHeN1Ldmbyp78AoFUzLtPXNGLCM6C7hYntQzX",
+      "rank": 67,
+      "return_age": -1.0,
+      "token": "MOTES"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T18:06:40Z",
+      "launchpad": "pumpswap",
+      "pool": "FMWtE6yVziNdk3vSkVn6VpWNp7eYSg7mq8SJQiHh9NxY",
+      "rank": 68,
+      "return_age": -1.0,
+      "token": "ACR"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T17:38:05Z",
+      "launchpad": "pumpswap",
+      "pool": "G4h6vA63ToWN8hNdj5XgAjZTTurWahSfUeC7TpbXS1AF",
+      "rank": 69,
+      "return_age": -1.0,
+      "token": "QRL"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T16:50:18Z",
+      "launchpad": "pumpswap",
+      "pool": "GH4aGEi8f9NR2BH1tnhaQD3KyxNr4Nz2KpCugEfBN5uq",
+      "rank": 70,
+      "return_age": -1.0,
+      "token": "MPC"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T14:33:33Z",
+      "launchpad": "pumpswap",
+      "pool": "GjJRge1YKpkghn7ok8VyPnH4GEJ6wqkCmMthK1V72NZT",
+      "rank": 71,
+      "return_age": -1.0,
+      "token": "Orion"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T15:30:31Z",
+      "launchpad": "pumpswap",
+      "pool": "GuMTrhCwWrvQ39MgW2BP1mBk4hELT4uzY5NGkoSxskQj",
+      "rank": 72,
+      "return_age": -1.0,
+      "token": "Clavicular"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T13:27:03Z",
+      "launchpad": "pumpswap",
+      "pool": "GwdArMsVpqTUmsLmpxBjEHW4EaYNsYYPNSYyhcVtYKXQ",
+      "rank": 73,
+      "return_age": -1.0,
+      "token": "FLY"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T13:09:10Z",
+      "launchpad": "pumpswap",
+      "pool": "Hf5xzhLU9DSdug8rU7CzNhZuzpU7WQZNrZVzFLCNh3Ho",
+      "rank": 74,
+      "return_age": -1.0,
+      "token": "QRL"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T20:29:49Z",
+      "launchpad": "pumpswap",
+      "pool": "Rk4k5b26vacw5ZtGS9fWUscTBaoaay812vNKWgebp6j",
+      "rank": 75,
+      "return_age": -1.0,
+      "token": "LAURA"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-12-06T16:41:20Z",
+      "launchpad": "pumpswap",
+      "pool": "S6WKaRJYjf5iDr8gDKu3PcCH6KirpejF9Jsj7vBNmxc",
+      "rank": 76,
+      "return_age": -1.0,
+      "token": "Nasduck"
+    }
+  ],
+  "halves": {
+    "first": {
+      "mean": 34.522706,
+      "median": -0.990138,
+      "n": 38
+    },
+    "second": {
+      "mean": 4.603594,
+      "median": -0.953955,
+      "n": 38
+    }
+  },
+  "headline": {
+    "cohort_mean_pct": 1956.3,
+    "cohort_median_pct": -95.6,
+    "inflation_vs_mean_pp": 10870.3,
+    "inflation_vs_median_pp": 12922.2,
+    "survivor_top10_mean_pct": 12826.6
+  },
+  "honest_top10": [
+    {
+      "alive": true,
+      "pool": "8PGGLn2dtqMiTsYuy91HMGc9RWrZquAFTtUPhBLsCh4S",
+      "rank": 1,
+      "return_age": 1061.048114,
+      "token": "NOAF"
+    },
+    {
+      "alive": false,
+      "pool": "2ynAYrxtFjyXPkdzBhkcshcVSRuCNiaHNvMhtGfDiZxn",
+      "rank": 2,
+      "return_age": 262.952488,
+      "token": "UBF"
+    },
+    {
+      "alive": true,
+      "pool": "5Yr8vab3UUM5LN1XoCLe29z4WXM9Ve2HDQ2Z1kZpy8Mj",
+      "rank": 3,
+      "return_age": 197.170823,
+      "token": "Blip"
+    },
+    {
+      "alive": true,
+      "pool": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+      "rank": 4,
+      "return_age": 15.455663,
+      "token": "Blip"
+    },
+    {
+      "alive": true,
+      "pool": "DdqXfT7ub9b5KJh4RrfBYxCLmVaGCkZFpuR5MwoS64M8",
+      "rank": 5,
+      "return_age": 2.112312,
+      "token": "FIGHT"
+    },
+    {
+      "alive": true,
+      "pool": "4vRtj8J6bpacNX4uM3ZpfhuvMduugnEp2h7bv6Xe1H6x",
+      "rank": 6,
+      "return_age": 2.078612,
+      "token": "Blip"
+    },
+    {
+      "alive": true,
+      "pool": "2UCPWa1iZ17wPYkcLEARFwcpWKVDC4keacDXsE2zm3SD",
+      "rank": 7,
+      "return_age": 1.810905,
+      "token": "MONA"
+    },
+    {
+      "alive": true,
+      "pool": "B9XJNJJ4YnwziZ91UpA89Lusx55VbUiEaKRktYyjbEZg",
+      "rank": 8,
+      "return_age": 1.4032,
+      "token": "Cockroach"
+    },
+    {
+      "alive": true,
+      "pool": "Ef7zs2QhhBdNm6yJSoYktfew84uHeJGUY96gcsZm9Nne",
+      "rank": 9,
+      "return_age": 1.285909,
+      "token": "LAURA"
+    },
+    {
+      "alive": true,
+      "pool": "44L49U6GBnBwDG56TmePHC2k4m6gL291hyR3iLfJ1V4P",
+      "rank": 10,
+      "return_age": 0.219016,
+      "token": "QROLL"
+    }
+  ],
+  "method": {
+    "age_days": 1,
+    "down_threshold": -0.5,
+    "limits": [
+      "队列枚举有偏：免 key 的 pools 列表只给前 200 名（按热度排），彻底归零的池子进不了榜，死币占比与 headline 虚高都是下限，不是全队列真相。",
+      "审计年龄那天的日线在当天结束前不完整，收盘价 = 取数时最新价。",
+      "快照稀疏：两次快照之间的死亡要到下一次快照才看见。",
+      "OHLCV 的 bar 内路径不可见：bar 内先跌后涨与先涨后跌无法区分。",
+      "OHLCV 没有历史流动性与交易笔数，存活只按当日成交量判：还剩成交量但价格跌没的池子仍算活着。",
+      "回报以快照价格计，不含交易滑点与手续费；死池按归零计，不抹掉。",
+      "上线价格缺失的池子不进回报统计，但仍计入队列人数与死活。"
+    ],
+    "min_volume_24h_usd": 1000.0,
+    "top_n": 10
+  },
+  "survivor_top10": [
+    {
+      "alive": true,
+      "pool": "8PGGLn2dtqMiTsYuy91HMGc9RWrZquAFTtUPhBLsCh4S",
+      "rank": 1,
+      "return_age": 1061.048114,
+      "token": "NOAF"
+    },
+    {
+      "alive": true,
+      "pool": "5Yr8vab3UUM5LN1XoCLe29z4WXM9Ve2HDQ2Z1kZpy8Mj",
+      "rank": 2,
+      "return_age": 197.170823,
+      "token": "Blip"
+    },
+    {
+      "alive": true,
+      "pool": "2SsqUyn6b56CVFYPuntD7Yjz9XMZVVjEq6CFySjof46c",
+      "rank": 3,
+      "return_age": 15.455663,
+      "token": "Blip"
+    },
+    {
+      "alive": true,
+      "pool": "DdqXfT7ub9b5KJh4RrfBYxCLmVaGCkZFpuR5MwoS64M8",
+      "rank": 4,
+      "return_age": 2.112312,
+      "token": "FIGHT"
+    },
+    {
+      "alive": true,
+      "pool": "4vRtj8J6bpacNX4uM3ZpfhuvMduugnEp2h7bv6Xe1H6x",
+      "rank": 5,
+      "return_age": 2.078612,
+      "token": "Blip"
+    },
+    {
+      "alive": true,
+      "pool": "2UCPWa1iZ17wPYkcLEARFwcpWKVDC4keacDXsE2zm3SD",
+      "rank": 6,
+      "return_age": 1.810905,
+      "token": "MONA"
+    },
+    {
+      "alive": true,
+      "pool": "B9XJNJJ4YnwziZ91UpA89Lusx55VbUiEaKRktYyjbEZg",
+      "rank": 7,
+      "return_age": 1.4032,
+      "token": "Cockroach"
+    },
+    {
+      "alive": true,
+      "pool": "Ef7zs2QhhBdNm6yJSoYktfew84uHeJGUY96gcsZm9Nne",
+      "rank": 8,
+      "return_age": 1.285909,
+      "token": "LAURA"
+    },
+    {
+      "alive": true,
+      "pool": "44L49U6GBnBwDG56TmePHC2k4m6gL291hyR3iLfJ1V4P",
+      "rank": 9,
+      "return_age": 0.219016,
+      "token": "QROLL"
+    },
+    {
+      "alive": true,
+      "pool": "sSi8HJkcX4oPSB2fkEUCZYG58QYcinEmp3BpbtrwDRQ",
+      "rank": 10,
+      "return_age": 0.078313,
+      "token": "WBTC"
+    }
+  ],
+  "survivor_top10_mean": 128.266287,
+  "survivor_top10_mean_pct": 12826.6,
+  "twin": {
+    "full_cohort": {
+      "mean": 19.56315,
+      "median": -0.956036,
+      "n": 76
+    },
+    "survivors_only": {
+      "mean": 48.867934,
+      "median": -0.520642,
+      "n": 26
+    }
+  }
+}

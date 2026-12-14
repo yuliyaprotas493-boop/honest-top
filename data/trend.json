@@ -1,0 +1,265 @@
+{
+  "cohorts": [
+    {
+      "audit": "audit-20261207.json",
+      "cohort_mean_pct": 1956.3,
+      "cohort_median_pct": -95.6,
+      "dead_share_pct": 65.8,
+      "down_half_share_pct": 78.9,
+      "inflation_vs_median_pp": 12922.2,
+      "launch_date": "2026-12-06",
+      "n": 76,
+      "n_alive": 26,
+      "n_dead": 50,
+      "snapshot": "snapshot-20261207.json",
+      "survivor_top10_mean_pct": 12826.6,
+      "zero_share_pct": 38.2
+    },
+    {
+      "audit": "audit-20261208.json",
+      "cohort_mean_pct": 5712.0,
+      "cohort_median_pct": -100.0,
+      "dead_share_pct": 76.2,
+      "down_half_share_pct": 86.1,
+      "inflation_vs_median_pp": 70781.8,
+      "launch_date": "2026-12-07",
+      "n": 122,
+      "n_alive": 29,
+      "n_dead": 93,
+      "snapshot": "snapshot-20261208.json",
+      "survivor_top10_mean_pct": 70681.8,
+      "zero_share_pct": 66.4
+    },
+    {
+      "audit": "audit-20261209.json",
+      "cohort_mean_pct": 18121.0,
+      "cohort_median_pct": -100.0,
+      "dead_share_pct": 86.4,
+      "down_half_share_pct": 88.1,
+      "inflation_vs_median_pp": 214965.3,
+      "launch_date": "2026-12-08",
+      "n": 118,
+      "n_alive": 16,
+      "n_dead": 102,
+      "snapshot": "snapshot-20261209.json",
+      "survivor_top10_mean_pct": 214865.3,
+      "zero_share_pct": 75.4
+    },
+    {
+      "audit": "audit-20261210.json",
+      "cohort_mean_pct": 1078.0,
+      "cohort_median_pct": -100.0,
+      "dead_share_pct": 82.1,
+      "down_half_share_pct": 86.3,
+      "inflation_vs_median_pp": 13690.3,
+      "launch_date": "2026-12-09",
+      "n": 117,
+      "n_alive": 21,
+      "n_dead": 96,
+      "snapshot": "snapshot-20261210.json",
+      "survivor_top10_mean_pct": 13590.3,
+      "zero_share_pct": 67.5
+    },
+    {
+      "audit": "audit-20261211.json",
+      "cohort_mean_pct": 51500.9,
+      "cohort_median_pct": -100.0,
+      "dead_share_pct": 78.4,
+      "down_half_share_pct": 84.0,
+      "inflation_vs_median_pp": 644787.5,
+      "launch_date": "2026-12-10",
+      "n": 125,
+      "n_alive": 27,
+      "n_dead": 98,
+      "snapshot": "snapshot-20261211.json",
+      "survivor_top10_mean_pct": 644687.5,
+      "zero_share_pct": 65.6
+    },
+    {
+      "audit": "audit-20261212.json",
+      "cohort_mean_pct": 94185.3,
+      "cohort_median_pct": -100.0,
+      "dead_share_pct": 76.2,
+      "down_half_share_pct": 80.2,
+      "inflation_vs_median_pp": 1180195.2,
+      "launch_date": "2026-12-11",
+      "n": 126,
+      "n_alive": 30,
+      "n_dead": 96,
+      "snapshot": "snapshot-20261212.json",
+      "survivor_top10_mean_pct": 1180095.2,
+      "zero_share_pct": 60.3
+    },
+    {
+      "audit": "audit-20261213.json",
+      "cohort_mean_pct": 5049.3,
+      "cohort_median_pct": -100.0,
+      "dead_share_pct": 81.2,
+      "down_half_share_pct": 79.0,
+      "inflation_vs_median_pp": 69889.8,
+      "launch_date": "2026-12-12",
+      "n": 138,
+      "n_alive": 26,
+      "n_dead": 112,
+      "snapshot": "snapshot-20261213.json",
+      "survivor_top10_mean_pct": 69789.8,
+      "zero_share_pct": 65.2
+    },
+    {
+      "audit": "audit-20261214.json",
+      "cohort_mean_pct": 42024.5,
+      "cohort_median_pct": -100.0,
+      "dead_share_pct": 81.6,
+      "down_half_share_pct": 84.6,
+      "inflation_vs_median_pp": 572629.6,
+      "launch_date": "2026-12-13",
+      "n": 136,
+      "n_alive": 25,
+      "n_dead": 111,
+      "snapshot": "snapshot-20261214.json",
+      "survivor_top10_mean_pct": 572529.6,
+      "zero_share_pct": 68.4
+    }
+  ],
+  "launchpad_by_date": {
+    "2026-12-06": {
+      "meteora-dlmm-pro": {
+        "dead_share_pct": 0.0,
+        "n": 2,
+        "n_alive": 2
+      },
+      "orca": {
+        "dead_share_pct": 0.0,
+        "n": 1,
+        "n_alive": 1
+      },
+      "pumpswap": {
+        "dead_share_pct": 68.5,
+        "n": 73,
+        "n_alive": 23
+      }
+    },
+    "2026-12-07": {
+      "meteora-dlmm-pro": {
+        "dead_share_pct": 0.0,
+        "n": 1,
+        "n_alive": 1
+      },
+      "pumpswap": {
+        "dead_share_pct": 76.9,
+        "n": 121,
+        "n_alive": 28
+      }
+    },
+    "2026-12-08": {
+      "pumpswap": {
+        "dead_share_pct": 87.2,
+        "n": 117,
+        "n_alive": 15
+      },
+      "raydium": {
+        "dead_share_pct": 0.0,
+        "n": 1,
+        "n_alive": 1
+      }
+    },
+    "2026-12-09": {
+      "pumpswap": {
+        "dead_share_pct": 82.1,
+        "n": 117,
+        "n_alive": 21
+      }
+    },
+    "2026-12-10": {
+      "pumpswap": {
+        "dead_share_pct": 79.0,
+        "n": 124,
+        "n_alive": 26
+      },
+      "raydium": {
+        "dead_share_pct": 0.0,
+        "n": 1,
+        "n_alive": 1
+      }
+    },
+    "2026-12-11": {
+      "pump-fun": {
+        "dead_share_pct": 100.0,
+        "n": 2,
+        "n_alive": 0
+      },
+      "pumpswap": {
+        "dead_share_pct": 76.2,
+        "n": 122,
+        "n_alive": 29
+      },
+      "raydium": {
+        "dead_share_pct": 50.0,
+        "n": 2,
+        "n_alive": 1
+      }
+    },
+    "2026-12-12": {
+      "meteora-dlmm-pro": {
+        "dead_share_pct": 0.0,
+        "n": 1,
+        "n_alive": 1
+      },
+      "pump-fun": {
+        "dead_share_pct": 100.0,
+        "n": 5,
+        "n_alive": 0
+      },
+      "pumpswap": {
+        "dead_share_pct": 81.5,
+        "n": 130,
+        "n_alive": 24
+      },
+      "raydium": {
+        "dead_share_pct": 50.0,
+        "n": 2,
+        "n_alive": 1
+      }
+    },
+    "2026-12-13": {
+      "pumpswap": {
+        "dead_share_pct": 82.2,
+        "n": 135,
+        "n_alive": 24
+      },
+      "raydium": {
+        "dead_share_pct": 0.0,
+        "n": 1,
+        "n_alive": 1
+      }
+    }
+  },
+  "launchpad_combined": {
+    "meteora-dlmm-pro": {
+      "dead_share_pct": 0.0,
+      "n": 4,
+      "n_alive": 4
+    },
+    "orca": {
+      "dead_share_pct": 0.0,
+      "n": 1,
+      "n_alive": 1
+    },
+    "pump-fun": {
+      "dead_share_pct": 100.0,
+      "n": 7,
+      "n_alive": 0
+    },
+    "pumpswap": {
+      "dead_share_pct": 79.8,
+      "n": 939,
+      "n_alive": 190
+    },
+    "raydium": {
+      "dead_share_pct": 28.6,
+      "n": 7,
+      "n_alive": 5
+    }
+  },
+  "note": "launchpad 拆分样本极小：8 批合计 958 支里 pumpswap 占 939 支，其余 19 支是meteora-dlmm-pro 4 支、orca 1 支、pump-fun 7 支、raydium 7 支。非 pumpswap 的死币占比没有统计意义，只列数、不比较、不画曲线。"
+}

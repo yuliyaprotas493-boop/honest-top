@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Honest Top / 诚实榜 — Solana 涨幅榜幸存者偏差审计</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <h1>Honest Top <span class="cn">诚实榜</span></h1>
+  <p class="tagline">所有人都在晒“涨幅榜前十涨了 200%”。我们把死掉的币算回去，重排一张诚实的榜。</p>
+</header>
+
+<div class="live-banner" role="status">
+  <strong>真实数据：</strong><span id="banner-cohort">2026-12-07 上线的 Solana 新池，1 日审计（GeckoTerminal 免 key 实取，非演示数）。</span><span id="fetch-info"></span>
+  <button id="try-live" type="button">取数说明</button>
+  <span id="live-status" class="live-status" aria-live="polite"></span>
+</div>
+
+<main>
+  <section class="picker" aria-label="自选窗口">
+    <h2>自选窗口 <span class="board-note">上线日任选一批，整页跟着换</span></h2>
+    <div id="cohort-picker" class="picker-buttons" role="group" aria-label="上线日"></div>
+  </section>
+
+  <section class="headline" aria-label="偏差数字">
+    <div class="headline-number"><span id="inflation">—</span><span class="unit">个百分点</span></div>
+    <p class="headline-text">这张涨幅榜虚高了 <strong id="inflation-text">—</strong></p>
+    <p class="headline-sub">
+      幸存者前十均值 <strong id="survivor-mean">—</strong>
+      &nbsp;vs&nbsp; 全队列中位数 <strong id="cohort-median">—</strong>
+      （全队列均值 <span id="cohort-mean">—</span>）
+    </p>
+  </section>
+
+  <section class="stats" aria-label="关键数字">
+    <div class="stat"><div class="stat-value" id="dead-share">—</div><div class="stat-label">死币占比</div></div>
+    <div class="stat"><div class="stat-value" id="down-share">—</div><div class="stat-label">腰斩占比（跌超一半）</div></div>
+    <div class="stat"><div class="stat-value" id="cohort-n">—</div><div class="stat-label">队列池子（活 / 死）</div></div>
+    <div class="stat"><div class="stat-value" id="window">—</div><div class="stat-label">上线窗口</div></div>
+  </section>
+
+  <section class="boards" aria-label="双榜对照">
+    <div class="board">
+      <h2>幸存者榜 <span class="board-note">只看活着的池子</span></h2>
+      <table><thead><tr><th>#</th><th>代币</th><th class="ret-header">涨幅</th></tr></thead>
+      <tbody id="survivor-board"></tbody></table>
+    </div>
+    <div class="board honest">
+      <h2>诚实榜 <span class="board-note">全队列，死池也在内</span></h2>
+      <table><thead><tr><th>#</th><th>代币</th><th class="ret-header">涨幅</th></tr></thead>
+      <tbody id="honest-board"></tbody></table>
+      <p class="board-foot">死池按归零计（-100%），排在榜底，不会从分母里抹掉。</p>
+    </div>
+  </section>
+
+  <section class="twin" aria-label="幸存者双胞胎对照">
+    <h2>双胞胎对照 <span class="board-note">同一批上线，只看活着的 vs 全算</span></h2>
+    <table class="twin-table">
+      <thead><tr><th></th><th>支数</th><th>中位数</th><th>均值</th></tr></thead>
+      <tbody>
+        <tr><td>只看活着的</td><td id="twin-alive-n">—</td><td id="twin-alive-median">—</td><td id="twin-alive-mean">—</td></tr>
+        <tr><td>全队列</td><td id="twin-full-n">—</td><td id="twin-full-median">—</td><td id="twin-full-mean">—</td></tr>
+      </tbody>
+    </table>
+    <h3>收益分布</h3>
+    <div id="distribution"></div>
+  </section>
+
+  <section class="halves" aria-label="样本内外切分">
+    <h2>样本内外切分 <span class="board-note">按上线时间对半，前半建规则、后半验</span></h2>
+    <table class="twin-table">
+      <thead><tr><th></th><th>支数</th><th>中位数</th><th>均值</th></tr></thead>
+      <tbody id="halves-body"></tbody>
+    </table>
+    <p class="board-foot" id="halves-note"></p>
+  </section>
+
+  <section class="trend" aria-label="多日趋势">
+    <h2>多日趋势 <span class="board-note">每天一批，同一口径</span></h2>
+    <table class="trend-table">
+      <thead><tr><th>上线日</th><th class="num">队列</th><th class="num">死币占比</th><th class="num">归零占比</th><th class="num">全队列中位数</th><th class="num">幸存者前十均值</th><th class="num">虚高</th></tr></thead>
+      <tbody id="trend-body"></tbody>
+    </table>
+    <h3>按 launchpad 存活</h3>
+    <table class="trend-table">
+      <thead><tr><th>launchpad</th><th class="num">队列</th><th class="num">活着</th><th class="num">死币占比</th></tr></thead>
+      <tbody id="launchpad-body"></tbody>
+    </table>
+    <p class="board-foot" id="trend-note"></p>
+  </section>
+
+  <section class="coins" aria-label="全量生死表">
+    <h2>全量生死表 <span class="board-note">每枚币一行，死池也在内</span></h2>
+    <p class="coins-controls">
+      <label>launchpad
+        <select id="lp-filter"><option value="">全部</option></select>
+      </label>
+      <span id="coin-count" class="board-foot"></span>
+    </p>
+    <table class="coins-table">
+      <thead><tr><th>#</th><th>代币</th><th>launchpad</th><th>上线时间</th><th>生死</th><th class="ret-header num">涨幅</th></tr></thead>
+      <tbody id="coin-table"></tbody>
+    </table>
+    <p class="board-foot">同名代币太多时，名字后跟池子地址前 4 位区分（例如两个 UBF 是不同的池子）。</p>
+  </section>
+
+  <section class="share" aria-label="分享">
+    <h2>分享这份审计</h2>
+    <pre id="thread-preview" class="thread-preview"></pre>
+    <p class="share-buttons">
+      <button id="copy-thread" type="button">复制 X 串文</button>
+      <button id="download-report" type="button">下载报告 .txt</button>
+      <span id="share-status" class="live-status" aria-live="polite"></span>
+    </p>
+  </section>
+
+  <section class="method" aria-label="方法论">
+    <h2>方法论（大白话）</h2>
+    <ul>
+      <li><strong>队列：</strong>滚动 1 天窗口——昨天上线的池子一出现就记下来，死池留在数据里，不删。队列按天滚动（例如 12 月 8 日取数时是 2026-12-07 上线的 122 支池子，取自 GeckoTerminal pools 列表前 200 名）。</li>
+      <li><strong>快照：</strong>每个池子在审计年龄那天取价格与成交量（v1 是上线后第 1 天）。</li>
+      <li><strong>什么算活着：</strong>审计年龄那天当日成交量 ≥ 1,000 美元，并且价格 &gt; 0。两条都满足才算活，否则算死；没有那天快照的池子算死。OHLCV 没有历史流动性，所以不用流动性口径。</li>
+      <li><strong>回报：</strong>审计年龄那天价格 / 上线价格 - 1；消失的池子按 -100% 计。</li>
+      <li><strong>headline 虚高：</strong>幸存者前十均值 − 全队列中位数。</li>
+    </ul>
+    <h3>诚实 limits（什么算不准）</h3>
+    <ul id="limits"></ul>
+  </section>
+</main>
+
+<footer>
+  <p>数据：GeckoTerminal 公开 API（免 key），全部为 Solana 链上池子数据（network=solana）；快照文件 <span id="footer-snapshot">data/snapshot-20261208.json</span>，审计结果 <span id="footer-audit">data/audit-20261208.json</span>。队列只覆盖 pools 列表前 200 名里筛出的池子，彻底归零的池子不在榜内，死币占比与虚高数字都是下限。</p>
+  <p>Honest Top — Long Tail 黑客松（CoinGecko × Superteam），Analytics, Data &amp; Media 赛道。只审计过去的榜单，不预测、不给投资建议。</p>
+  <p id="load-error" class="load-error" hidden>数据文件没能加载：请用 <code>python3 -m http.server</code> 从 honest-top 目录启动后打开本站（直接双击 HTML 文件时浏览器不允许读本地 JSON）。</p>
+</footer>
+
+<script src="share.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

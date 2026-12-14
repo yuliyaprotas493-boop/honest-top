@@ -1,0 +1,345 @@
+{
+  "cohort": {
+    "dead_share": 0.166667,
+    "n": 12,
+    "n_alive": 10,
+    "n_dead": 2,
+    "window": {
+      "end": "2026-11-15",
+      "network": "solana",
+      "start": "2026-11-01"
+    }
+  },
+  "cohort_mean": 0.643333,
+  "cohort_median": 0.5,
+  "dead_share": 0.166667,
+  "distribution": {
+    "buckets": [
+      "-100%（归零/死亡）",
+      "-100% ~ -50%",
+      "-50% ~ 0%",
+      "0% ~ +100%",
+      "+100% ~ +500%",
+      "+500% 以上"
+    ],
+    "full_cohort": [
+      1,
+      2,
+      1,
+      4,
+      4,
+      0
+    ],
+    "survivors_only": [
+      0,
+      1,
+      1,
+      4,
+      4,
+      0
+    ]
+  },
+  "down_half_share": 0.25,
+  "entries": [
+    {
+      "alive": true,
+      "launched_at": "2026-11-02T10:00:00Z",
+      "launchpad": "pump.fun",
+      "pool": "AaMoon111111111111111111111111111111111111111",
+      "rank": 1,
+      "return_age": 3.0,
+      "token": "MOON"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-11-03T11:00:00Z",
+      "launchpad": "pump.fun",
+      "pool": "BbRocket22222222222222222222222222222222222222",
+      "rank": 2,
+      "return_age": 2.5,
+      "token": "ROCKET"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-11-04T09:30:00Z",
+      "launchpad": "Raydium",
+      "pool": "CcComet333333333333333333333333333333333333333",
+      "rank": 3,
+      "return_age": 1.8,
+      "token": "COMET"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-11-05T14:00:00Z",
+      "launchpad": "Meteora",
+      "pool": "DdNova4444444444444444444444444444444444444444",
+      "rank": 4,
+      "return_age": 1.2,
+      "token": "NOVA"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-11-06T08:00:00Z",
+      "launchpad": "pump.fun",
+      "pool": "EeOrbit5555555555555555555555555555555555555555",
+      "rank": 5,
+      "return_age": 0.8,
+      "token": "ORBIT"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-11-07T12:00:00Z",
+      "launchpad": "Orca",
+      "pool": "FfPulse6666666666666666666666666666666666666666",
+      "rank": 6,
+      "return_age": 0.5,
+      "token": "PULSE"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-11-08T16:00:00Z",
+      "launchpad": "Raydium",
+      "pool": "LlAtlas7777777777777777777777777777777777777777",
+      "rank": 7,
+      "return_age": 0.5,
+      "token": "ATLAS"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-11-09T10:00:00Z",
+      "launchpad": "pump.fun",
+      "pool": "GgEmber8888888888888888888888888888888888888888",
+      "rank": 8,
+      "return_age": 0.2,
+      "token": "EMBER"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-11-10T13:00:00Z",
+      "launchpad": "Meteora",
+      "pool": "HhDrift9999999999999999999999999999999999999999",
+      "rank": 9,
+      "return_age": -0.2,
+      "token": "DRIFT"
+    },
+    {
+      "alive": true,
+      "launched_at": "2026-11-11T09:00:00Z",
+      "launchpad": "pump.fun",
+      "pool": "IiFadeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "rank": 10,
+      "return_age": -0.6,
+      "token": "FADE"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-11-13T11:00:00Z",
+      "launchpad": "pump.fun",
+      "pool": "KkDustCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCCC",
+      "rank": 11,
+      "return_age": -0.98,
+      "token": "DUST"
+    },
+    {
+      "alive": false,
+      "launched_at": "2026-11-12T15:00:00Z",
+      "launchpad": "pump.fun",
+      "pool": "JjGhostBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBBB",
+      "rank": 12,
+      "return_age": -1.0,
+      "token": "GHOST"
+    }
+  ],
+  "halves": {
+    "first": {
+      "mean": 1.633333,
+      "median": 1.5,
+      "n": 6
+    },
+    "second": {
+      "mean": -0.346667,
+      "median": -0.4,
+      "n": 6
+    }
+  },
+  "headline": {
+    "cohort_mean_pct": 64.3,
+    "cohort_median_pct": 50.0,
+    "inflation_vs_mean_pp": 32.7,
+    "inflation_vs_median_pp": 47.0,
+    "survivor_top10_mean_pct": 97.0
+  },
+  "honest_top10": [
+    {
+      "alive": true,
+      "pool": "AaMoon111111111111111111111111111111111111111",
+      "rank": 1,
+      "return_age": 3.0,
+      "token": "MOON"
+    },
+    {
+      "alive": true,
+      "pool": "BbRocket22222222222222222222222222222222222222",
+      "rank": 2,
+      "return_age": 2.5,
+      "token": "ROCKET"
+    },
+    {
+      "alive": true,
+      "pool": "CcComet333333333333333333333333333333333333333",
+      "rank": 3,
+      "return_age": 1.8,
+      "token": "COMET"
+    },
+    {
+      "alive": true,
+      "pool": "DdNova4444444444444444444444444444444444444444",
+      "rank": 4,
+      "return_age": 1.2,
+      "token": "NOVA"
+    },
+    {
+      "alive": true,
+      "pool": "EeOrbit5555555555555555555555555555555555555555",
+      "rank": 5,
+      "return_age": 0.8,
+      "token": "ORBIT"
+    },
+    {
+      "alive": true,
+      "pool": "FfPulse6666666666666666666666666666666666666666",
+      "rank": 6,
+      "return_age": 0.5,
+      "token": "PULSE"
+    },
+    {
+      "alive": true,
+      "pool": "LlAtlas7777777777777777777777777777777777777777",
+      "rank": 7,
+      "return_age": 0.5,
+      "token": "ATLAS"
+    },
+    {
+      "alive": true,
+      "pool": "GgEmber8888888888888888888888888888888888888888",
+      "rank": 8,
+      "return_age": 0.2,
+      "token": "EMBER"
+    },
+    {
+      "alive": true,
+      "pool": "HhDrift9999999999999999999999999999999999999999",
+      "rank": 9,
+      "return_age": -0.2,
+      "token": "DRIFT"
+    },
+    {
+      "alive": true,
+      "pool": "IiFadeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "rank": 10,
+      "return_age": -0.6,
+      "token": "FADE"
+    }
+  ],
+  "method": {
+    "age_days": 30,
+    "down_threshold": -0.5,
+    "limits": [
+      "队列枚举有偏：免 key 的 pools 列表只给前 200 名（按热度排），彻底归零的池子进不了榜，死币占比与 headline 虚高都是下限，不是全队列真相。",
+      "审计年龄那天的日线在当天结束前不完整，收盘价 = 取数时最新价。",
+      "快照稀疏：两次快照之间的死亡要到下一次快照才看见。",
+      "OHLCV 的 bar 内路径不可见：bar 内先跌后涨与先涨后跌无法区分。",
+      "OHLCV 没有历史流动性与交易笔数，存活只按当日成交量判：还剩成交量但价格跌没的池子仍算活着。",
+      "回报以快照价格计，不含交易滑点与手续费；死池按归零计，不抹掉。",
+      "上线价格缺失的池子不进回报统计，但仍计入队列人数与死活。"
+    ],
+    "min_volume_24h_usd": 1000.0,
+    "top_n": 10
+  },
+  "survivor_top10": [
+    {
+      "alive": true,
+      "pool": "AaMoon111111111111111111111111111111111111111",
+      "rank": 1,
+      "return_age": 3.0,
+      "token": "MOON"
+    },
+    {
+      "alive": true,
+      "pool": "BbRocket22222222222222222222222222222222222222",
+      "rank": 2,
+      "return_age": 2.5,
+      "token": "ROCKET"
+    },
+    {
+      "alive": true,
+      "pool": "CcComet333333333333333333333333333333333333333",
+      "rank": 3,
+      "return_age": 1.8,
+      "token": "COMET"
+    },
+    {
+      "alive": true,
+      "pool": "DdNova4444444444444444444444444444444444444444",
+      "rank": 4,
+      "return_age": 1.2,
+      "token": "NOVA"
+    },
+    {
+      "alive": true,
+      "pool": "EeOrbit5555555555555555555555555555555555555555",
+      "rank": 5,
+      "return_age": 0.8,
+      "token": "ORBIT"
+    },
+    {
+      "alive": true,
+      "pool": "FfPulse6666666666666666666666666666666666666666",
+      "rank": 6,
+      "return_age": 0.5,
+      "token": "PULSE"
+    },
+    {
+      "alive": true,
+      "pool": "LlAtlas7777777777777777777777777777777777777777",
+      "rank": 7,
+      "return_age": 0.5,
+      "token": "ATLAS"
+    },
+    {
+      "alive": true,
+      "pool": "GgEmber8888888888888888888888888888888888888888",
+      "rank": 8,
+      "return_age": 0.2,
+      "token": "EMBER"
+    },
+    {
+      "alive": true,
+      "pool": "HhDrift9999999999999999999999999999999999999999",
+      "rank": 9,
+      "return_age": -0.2,
+      "token": "DRIFT"
+    },
+    {
+      "alive": true,
+      "pool": "IiFadeAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "rank": 10,
+      "return_age": -0.6,
+      "token": "FADE"
+    }
+  ],
+  "survivor_top10_mean": 0.97,
+  "survivor_top10_mean_pct": 97.0,
+  "twin": {
+    "full_cohort": {
+      "mean": 0.643333,
+      "median": 0.5,
+      "n": 12
+    },
+    "survivors_only": {
+      "mean": 0.97,
+      "median": 0.65,
+      "n": 10
+    }
+  }
+}
